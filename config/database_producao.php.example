@@ -1,0 +1,28 @@
+<?php
+/**
+ * Configuração da Base de Dados para PRODUÇÃO (InfinityFree ou outros)
+ * 
+ * INSTRUÇÕES:
+ * 1. Copie este arquivo para database_producao.php (sem o .example)
+ * 2. Preencha com os dados do seu servidor de hospedagem
+ * 3. O sistema detectará automaticamente e usará estas configurações
+ * 4. NÃO COMMITE ESTE ARQUIVO NO GIT (adicione ao .gitignore)
+ */
+
+// Configurações para InfinityFree (ajuste conforme seu plano)
+$GLOBALS['db_config_producao'] = [
+    'host' => 'sqlXXX.infinityfree.com', // Substitua XXX pelo número do seu servidor (ex: sql200.infinityfree.com)
+    'db_name' => 'epiz_XXXXXX_gm_biblioteca', // Nome do banco de dados no InfinityFree (ex: epiz_123456_gm_biblioteca)
+    'username' => 'epiz_XXXXXX', // Seu usuário do banco (ex: epiz_123456)
+    'password' => 'sua_senha_aqui', // Sua senha do banco de dados
+    'port' => 3306 // Porta padrão MySQL (geralmente 3306)
+];
+
+// COMO OBTER ESTES DADOS:
+// 1. Acesse o cPanel do InfinityFree
+// 2. Vá em "MySQL Databases" ou "phpMyAdmin"
+// 3. As informações estarão lá:
+//    - Host: geralmente sqlXXX.infinityfree.com
+//    - Database: geralmente epiz_XXXXXX_nome_do_banco
+//    - Username: geralmente epiz_XXXXXX
+//    - Password: a senha que você definiu ao criar o banco

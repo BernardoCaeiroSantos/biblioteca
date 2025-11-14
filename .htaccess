@@ -1,0 +1,24 @@
+# Configurações compatíveis com InfinityFree
+# Versão simplificada - InfinityFree bloqueia muitas regras avançadas
+
+# Página inicial
+DirectoryIndex index.php index.html
+
+# Prevenir listagem de diretórios
+Options -Indexes
+
+# Proteger arquivos sensíveis (sintaxe compatível)
+<FilesMatch "\.(htaccess|htpasswd|ini|log|sh|sql|example)$">
+    Require all denied
+</FilesMatch>
+
+# Proteger arquivo de configuração de produção
+<Files "database_producao.php">
+    Require all denied
+</Files>
+
+# Nota: InfinityFree não permite:
+# - php_flag/php_value em .htaccess (use php.ini se disponível)
+# - RewriteEngine avançado
+# - Order Allow,Deny (sintaxe antiga)
+

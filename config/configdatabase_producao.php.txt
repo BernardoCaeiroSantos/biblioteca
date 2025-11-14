@@ -1,0 +1,7 @@
+htdocs/GM_BIBLIOTECA/
+├── index.php
+├── config/
+│   ├── database.php              ← Já existe
+│   ├── database_producao.php     ← CRIE AQUI!
+│   └── supabase_config.php
+└── pages/
